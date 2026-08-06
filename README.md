@@ -26,7 +26,7 @@ This repository contains projects that demonstrate how to build and consume REST
 ### Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/api-project.git
+git clone https://github.com/Hlulane-code/api-project.git
 ```
 
 ### Install dependencies
